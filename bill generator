@@ -1,0 +1,44 @@
+#include<stdio.h>
+void main()
+{
+    int n1,n2,n3,n4,n5,laptops=50000,monitor=30000,cpu=60000,mouse=1500,keyboard=2000,sum1,sum2;
+    int product1,product2,product3,product4,product5;
+    printf("The price of the laptop is '50000'\n");
+    printf("The price of the monitor is '30000'\n");
+    printf("The price of the cpu is '60000'\n");
+    printf("The price of the mouse is '1500\n");
+    printf("The price of the keyboard is '2000'\n");
+    printf("Enter the number of laptops purchased=\n");
+    scanf("%d",&n1);
+    printf("Enter the number of monitors purchased=\n");
+    scanf("%d",&n2);
+    printf("Enter the number of cpu purchased=\n");
+    scanf("%d",&n3);
+    printf("Enter the number of mouses purchased=\n");
+    scanf("%d",&n4);
+    printf("Enter the number of keyboards purchased=\n");
+    scanf("%d",&n5);
+    printf("**********************************************************************************\n");
+    printf("                                        Bill\n");
+    printf("**********************************************************************************\n");
+    printf("Name:Customers Name\n""Contact No:xxxxxxxxxx\n""Address:A street,b colony,Pune,Maharashtra\n""email:abc@gmail.com\n""Receipt no:10222xx\n");
+    printf("**********************************************************************************\n");
+    printf("Product Name                           Quantity                        Price\n");
+    product1=laptops*n1;
+    printf("1.Laptop                                %d                             %d\n",n1,product1);
+    product2=monitor*n2;
+    printf("2.Monitor                               %d                             %d\n",n2,product2);
+    product3=cpu*n3;
+    printf("3.Cpu                                   %d                             %d\n",n3,product3);
+    product4=mouse*n4;
+    printf("4.Mouse                                 %d                             %d\n",n4,product4);
+    product5=keyboard*n5;
+    printf("5.Keyboard                              %d                             %d\n",n5,product5);
+    printf("**********************************************************************************\n");
+    sum1=n1=n2+n3+n4+n5;
+    sum2=product1+product2+product3+product4+product5;
+    printf("Total                                   %d                             %d\n",sum1,sum2);
+    printf("**********************************************************************************\n");
+    printf("                                     THANK YOU\n");
+}
+
